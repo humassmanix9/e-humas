@@ -113,7 +113,7 @@
                         <div class="form-floating mb-3"><input type="text" class="form-control" id="absenNama" placeholder="Nama Lengkap" required><label>Nama Lengkap & Gelar</label></div>
                         <div class="form-floating mb-3">
                             <select class="form-select" id="absenJabatan" required>
-                                <option value="">-- Pilih Jabatan --</option><option value="Kepala Sekolah">Kepala Sekolah</option><option value="Wakasek bidang Kurikulum">Wakasek bidang Kurikulum</option><option value="Wakasek bidang Kesiswaan">Wakasek bidang Kesiswaan</option><option value="Wakasek bidang Humas">Wakasek bidang Humas</option><option value="Wakasek bidang Sarana & Prasarana">Wakasek bidang Sarana & Prasarana</option><option value="Ketua Pelaksana">Ketua Pelaksana</option><option value="Guru">Guru</option><option value="Tenaga Kependidikan">Tenaga Kependidikan</option><option value="Komite">Komite</option><option value="Koordinator Kelas">Koordinator Kelas</option><option value="Wali Murid">Wali Murid</option><option value="Murid">Murid</option>
+                                <option value="">-- Pilih Jabatan --</option><option value="Pengawas Sekolah">Pengawas Sekolah</option><option value="Kepala Sekolah">Kepala Sekolah</option><option value="Wakasek bidang Kurikulum">Wakasek bidang Kurikulum</option><option value="Wakasek bidang Kesiswaan">Wakasek bidang Kesiswaan</option><option value="Wakasek bidang Humas">Wakasek bidang Humas</option><option value="Wakasek bidang Sarana & Prasarana">Wakasek bidang Sarana & Prasarana</option><option value="Ketua Pelaksana">Ketua Pelaksana</option><option value="Guru">Guru</option><option value="Tenaga Kependidikan">Tenaga Kependidikan</option><option value="Komite">Komite</option><option value="Koordinator Kelas">Koordinator Kelas</option><option value="Wali Murid">Wali Murid</option><option value="Murid">Murid</option>
                             </select><label>Jabatan / Peran</label>
                         </div>
                         <div class="form-floating mb-3">
@@ -872,7 +872,7 @@
         };
 
         window.generatePDF = function(rapat, daftarHadir, jenisCetak) {
-            const jabatanOrder = ['Kepala Sekolah', 'Wakasek bidang Kurikulum', 'Wakasek bidang Kesiswaan', 'Wakasek bidang Humas', 'Wakasek bidang Sarana & Prasarana', 'Ketua Pelaksana', 'Guru', 'Tenaga Kependidikan', 'Komite', 'Koordinator Kelas', 'Wali Murid', 'Murid'];
+            const jabatanOrder = ['Pengawas Sekolah', 'Kepala Sekolah', 'Wakasek bidang Kurikulum', 'Wakasek bidang Kesiswaan', 'Wakasek bidang Humas', 'Wakasek bidang Sarana & Prasarana', 'Ketua Pelaksana', 'Guru', 'Tenaga Kependidikan', 'Komite', 'Koordinator Kelas', 'Wali Murid', 'Murid'];
             daftarHadir.sort((a, b) => { let indexA = jabatanOrder.indexOf(a.Jabatan); let indexB = jabatanOrder.indexOf(b.Jabatan); return (indexA === -1 ? 999 : indexA) - (indexB === -1 ? 999 : indexB); });
 
             let tglIndo = window.formatDateIndo(rapat.Tanggal); let notulisName = window.currentUser ? window.currentUser.nama : '.......................................'; let tglPelaksanaanFull = tglIndo.full;
